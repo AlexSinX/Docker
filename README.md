@@ -1,0 +1,1 @@
+![](C:\Users\AlexSin\Downloads\2026-05-06_07-21-31.png)
